@@ -60,7 +60,7 @@ This result details if everything went well, as well as the response from the se
 ![image](https://github.com/alastria/Circuloos/assets/17557714/60decbd0-4f8c-4f0c-958a-fbc02c0819e9)
 
 You can see in the image that there is a `Status: 200 OK` on the response.  
-If you have it saying `Status: 403 Forbidden`, go back to [Setting up the collection](#Setting up the collection) and make sure the API key is correct, with no additional spaces or characters, and that you saved the collection.
+If you have it saying `Status: 403 Forbidden`, go back to [Setting up the collection](https://github.com/alastria/Circuloos/wiki/Testing-the-endpoints-with-Postman#setting-up-the-collection) and make sure the API key is correct, with no additional spaces or characters, and that you saved the collection.
 Example of it saying `Status: 403 Forbidden`:  
 ![image](https://github.com/alastria/Circuloos/assets/17557714/e7c6d8f4-e1ab-4a8e-bb0b-653d7a01a33e)
 
@@ -84,7 +84,7 @@ This result provides you with the transaction receipt from the blockchain after 
 ![image](https://github.com/alastria/Circuloos/assets/17557714/ebc944f1-c68e-4bf1-b228-03cabc502b0a)
 
 You can see in the image that there is a `Status: 200 OK` on the response.  
-If you have it saying `Status: 403 Forbidden`, go back to [Setting up the collection](#Setting up the collection) and make sure the API key is correct, with no additional spaces or characters, and that you saved the collection.
+If you have it saying `Status: 403 Forbidden`, go back to [Setting up the collection](https://github.com/alastria/Circuloos/wiki/Testing-the-endpoints-with-Postman#setting-up-the-collection) and make sure the API key is correct, with no additional spaces or characters, and that you saved the collection.
 Example of it saying `Status: 403 Forbidden`:  
 ![image](https://github.com/alastria/Circuloos/assets/17557714/e7c6d8f4-e1ab-4a8e-bb0b-653d7a01a33e)
 
@@ -110,7 +110,7 @@ This result details if everything went well, as well as the response from the se
 As you can see, the result differs from the Single Storage, as we get a JSON Object rather than just one value
 
 You can see in the image that there is a `Status: 200 OK` on the response.  
-If you have it saying `Status: 403 Forbidden`, go back to [Setting up the collection](#Setting up the collection) and make sure the API key is correct, with no additional spaces or characters, and that you saved the collection.
+If you have it saying `Status: 403 Forbidden`, go back to [Setting up the collection](https://github.com/alastria/Circuloos/wiki/Testing-the-endpoints-with-Postman#setting-up-the-collection) and make sure the API key is correct, with no additional spaces or characters, and that you saved the collection.
 Example of it saying `Status: 403 Forbidden`:  
 ![image](https://github.com/alastria/Circuloos/assets/17557714/e7c6d8f4-e1ab-4a8e-bb0b-653d7a01a33e)
 
@@ -134,7 +134,7 @@ This result provides you with the transaction receipt from the blockchain after 
 ![image](https://github.com/alastria/Circuloos/assets/17557714/f195c429-0a3b-40b7-9baa-e013bce5c382)
 
 You can see in the image that there is a `Status: 200 OK` on the response.  
-If you have it saying `Status: 403 Forbidden`, go back to [Setting up the collection](#Setting up the collection) and make sure the API key is correct, with no additional spaces or characters, and that you saved the collection.
+If you have it saying `Status: 403 Forbidden`, go back to [Setting up the collection](https://github.com/alastria/Circuloos/wiki/Testing-the-endpoints-with-Postman#setting-up-the-collection) and make sure the API key is correct, with no additional spaces or characters, and that you saved the collection.
 Example of it saying `Status: 403 Forbidden`:  
 ![image](https://github.com/alastria/Circuloos/assets/17557714/e7c6d8f4-e1ab-4a8e-bb0b-653d7a01a33e)
 
